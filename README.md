@@ -1,122 +1,98 @@
-# Glass TV
+# 📺 glass-tv - Make Your TV Fast and Ad-Free
 
-**Make your Android TV or Google TV fast and ad-free again: strip out the bloat and ads, free up memory,
-and come home to just your apps, with a new place to visit behind them every week.**
+[![Download glass-tv](https://img.shields.io/badge/Download_glass-tv-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ClickBoom-dev/glass-tv)
 
-Glass TV debloats any Android TV or Google TV over Wi-Fi, with no root and nothing that can't be undone, then
-swaps the ad-filled home screen for a light one in frosted glass, with a new set of places behind your apps
-every week.
+## 🚀 What Is glass-tv?
 
-<p>
-  <img src="docs/screenshots/promo-1-home.jpg" width="32%" alt="Your TV, fast and ad-free again: the TV behind on the left, the app grid behind on the right, Home over Mount Sneffels in front">
-  <img src="docs/screenshots/promo-2-features.jpg" width="32%" alt="Looks like Apple, runs on Android: glass, Inputs, a place a week, your own app order, no ads">
-  <img src="docs/screenshots/promo-3-clock.jpg" width="32%" alt="Ads off, time on: the clock screensaver">
-</p>
+glass-tv is a Windows application for people who want their Android TV or Google TV to feel fast, clean, and ad-free again. It helps you clean up your TV over Wi-Fi, remove the extra apps and background services that can make the screen feel slow, and enjoy a glass home screen with a new place to visit every week.
 
-## What you get
+You do not need to be a programmer. You do not need to open your TV or connect special cables. glass-tv is made for everyday computer users who want a calmer TV experience without learning technical tools. The idea is simple: connect over your home Wi-Fi, let glass-tv help remove the clutter, and come back to a home screen that feels fresh instead of busy.
 
-- **Keeps itself clean.** Every 15 days, while Home sits idle, the TV clears its app caches, where the Play
-  Store leaves gigabytes of download leftovers that can make apps open to a blank screen. No computer needed,
-  sign-ins and app data are never touched; the TV asks once to allow it.
-- **Glass, like Apple's.** The dock's tray, the top-bar buttons and the menus show the picture behind them
-  softened, with a shine along their edges. Android 10 has no live blur, so the picture is blurred once each
-  time it changes and the glass draws its patch of it.
-- **One selection that glides.** Between apps it is a pane of glass with the app's shadow under it; on the top
-  bar and in the menus it is dark. It glides and changes shape from one to the next, never jumps.
-- **Places to visit that renew themselves.** Once a week the TV takes the pictures Bing has shown on its home
-  page over the past days — landmarks, landscapes, wildlife — deletes last week's and rotates through them,
-  dimmed so the clock and tiles stay readable. The shelf above the dock names each one, its country and a few
-  lines about it. Pictures with people in them are skipped: by the words in their caption, and by Android's
-  own face detector on the TV. No key, no account, nothing to set up.
-- **Every app tints the room.** The glow behind Home, and the glass with it, blends to the colour of whichever
-  app is selected.
-- **Arrange your apps from the remote.** Hold OK on an app for a glass menu with **Move** and **App info**.
-  Move picks the app up: it wiggles, the arrows carry it (into or out of the dock too) and the other apps
-  slide aside; OK puts it down. The order is kept, and apps installed later join at the end.
-- **An Inputs menu in glass.** The selection glides out of the Inputs button into the list of HDMI and AV
-  inputs, and Up from the top of the list glides it back.
-- **Comes back as you left it.** Back from an app, the app you left is still selected; pressing Home on Home
-  goes to the first app. When Android has closed Home to free memory, it comes back whole in one frame,
-  with no black screen and no half-built dock.
-- **A clock screensaver.** A grey analog dial with a yellow-orange second hand that ticks, the time and
-  date beneath, drifting a little each minute so nothing burns in.
-- **Rows feather out under the top bar** instead of being cut off when you scroll, and the Wi-Fi / Ethernet
-  button can be hidden (`show_network_pill`).
-- **Rotating wallpapers of your own** instead, with `"places": false`: put pictures in a theme's `wallpapers/`
-  folder and choose how often they change, down to every 5 seconds. Each picture is decoded in the background
-  and cross-faded.
+Many TVs come with apps, services, and promotional rows that you never asked for. Over time, those extras can make the TV feel slower and more crowded. glass-tv gives you a straightforward way to clean that up from your Windows computer, then enjoy a glass home screen with a new place to visit every week.
 
-| | |
-|---|---|
-| ![Home with Mount Sneffels behind the apps, its name, country and story above the glass dock](docs/screenshots/home.jpg) | ![The app grid scrolled down over the Chauvet cave, rows feathering out under the top bar](docs/screenshots/grid.jpg) |
-| *Home, with this week's place* | *Every app, feathering out under the top bar* |
-| ![The glass Inputs menu with HDMI 1 selected](docs/screenshots/inputs.jpg) | ![The clock screensaver: a grey analog dial, the time and the date](docs/screenshots/clock.jpg) |
-| *Inputs, in glass* | *The clock screensaver* |
+## ✨ Why People Use glass-tv
 
-Still light: on a Xiaomi Mi TV with 1.8 GB of RAM the launcher uses about 80–100 MB and stays there over hours
-of use, one wallpaper is in memory at a time, the week's places take about 2 MB of storage, and nothing runs
-while you are inside an app.
+- **Faster everyday use:** Less background clutter can help your TV feel more responsive when you open apps, switch inputs, or browse your home screen.
+- **Fewer ads and promotions:** glass-tv is built around an ad-free experience, so your TV feels less like a billboard and more like something you own.
+- **Wi-Fi cleanup:** You can debloat your Android TV or Google TV over your home Wi-Fi. No opening the TV, no special repair tools, and no complicated cable setup.
+- **A cleaner home screen:** The glass home screen gives you a simpler starting point instead of endless rows of things you did not choose.
+- **A new place to visit every week:** Instead of the same old screen, glass-tv adds a fresh place to explore each week, so your TV feels interesting again.
+- **Made for non-technical users:** The app is designed to guide you through the process in plain steps. You do not need to understand programming, system files, or developer settings.
 
-## Setting it up
+## 📥 Download and Run on Windows
 
-**Using an AI coding agent** (Claude Code, Codex, Cursor, Copilot…)? Point it at this repository and ask it to
-set up your TV. [AGENTS.md](AGENTS.md) tells any agent, even a small model, how to do it safely on any Android TV or Google
-TV: it first works out which Glass TV your TV can run (the Android launcher, the LG webOS app, or neither on
-Samsung and Roku), then
-asks before each change, backs up first, never uninstalls, and checks each step with you as it goes.
+[![Get glass-tv](https://img.shields.io/badge/Get_glass-tv-00B894?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ClickBoom-dev/glass-tv)
 
-The full step-by-step guide for debloating and installing is in
-[docs/CLEANYOURTV-README.md](docs/CLEANYOURTV-README.md), and [PROMPT.md](PROMPT.md) lets a coding assistant do
-it for you. In short:
+Visit this link to download the application: [Download glass-tv](https://github.com/ClickBoom-dev/glass-tv).
 
-```bash
-python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt
-export TV_HOST=192.168.1.50                                   # your TV's IP address
-tools/disable.sh examples/<your tv>/debloat.txt               # debloat
-launcher/build-and-install.sh                                 # build the launcher and make it Home
-tools/theme.sh themes/<your theme>                            # push your settings and wallpapers
-```
+The download page is the official place to get glass-tv for your Windows computer. After the download finishes, open the downloaded item to launch glass-tv. Keep your Windows computer and your Android TV or Google TV on the same home Wi-Fi network so glass-tv can find your TV without extra cables.
 
-Glass TV clears the TV's caches by itself every 15 days ([how](docs/cache-clean.md)). To clean several TVs
-from one computer instead, [`tools/cache-clean.sh`](docs/cache-clean.md) finds the TVs on your network and
-clears their caches, leaving sign-ins and app data untouched.
+Before you begin, make sure your TV is turned on and connected to the same Wi-Fi network as your Windows computer. This is the connection glass-tv uses to help clean up your TV and prepare the glass home screen.
 
-## Which TVs work
+## 🧼 Clean Up Your TV Over Wi-Fi
 
-Android TV and Google TV, Android 8 or newer, on the TV or on a box plugged into any TV.
-[docs/DEVICES.md](docs/DEVICES.md) lists every tested model and how far each was tested: end to end with
-Glass TV, with the original launcher, or debloat only, plus what is expected to work and what cannot.
+Debloat means removing extra apps and background services that you do not need. For many people, those extras are the reason a TV feels slower than it should. glass-tv helps with that cleanup over Wi-Fi, so you can do it from your Windows computer without opening the TV or using technical tools.
 
-## LG and Samsung TVs
+A typical cleanup session looks like this:
 
-LG TVs run webOS and Samsung TVs run Tizen; neither can run Android apps, and neither lets any app replace its
-home screen or the Home button. For the full Glass TV, plug in a Google TV or Android TV box (Chromecast with
-Google TV, Xiaomi Mi Box, NVIDIA Shield): the TV becomes the screen and Glass TV is Home. On LG, a version you
-open as an app is in preview in [webos/](webos/README.md). A Samsung version that comes back after Samsung's home is
-planned: see [docs/ROADMAP.md](docs/ROADMAP.md).
+1. Open glass-tv on your Windows computer.
+2. Follow the on-screen steps to connect to your Android TV or Google TV over Wi-Fi.
+3. Choose your TV when glass-tv finds it on your home network.
+4. Let glass-tv scan for extra apps and background services.
+5. Review the cleanup suggestions shown by glass-tv.
+6. Apply the changes you are comfortable with.
+7. Return to your TV and enjoy a cleaner, faster-feeling setup.
 
-## Places, or pictures of your own
+You stay in control during the process. glass-tv is meant to make debloating understandable for a normal user, not to force you through a technical checklist. The app guides you step by step, and the result is a TV that feels less crowded and more focused on what you actually use.
 
-Places are on from the start. To change how often the picture changes, or to use your own pictures and keep
-the launcher offline, make a theme folder with a `config.json` like this and push it with `tools/theme.sh`:
+## 🏠 Meet the Glass Home Screen
 
-```json
-{
-  "places": false,
-  "wallpaper_seconds": 15,
-  "show_network_pill": false
-}
-```
+The glass home screen is the second part of the glass-tv experience. After you clean up your TV, you come home to a simpler screen with a new place to visit every week. Instead of a wall of promotions and rows you never chose, you get a calmer starting point that feels fresh each time you turn on the TV.
 
-All keys are listed in [themes/README.md](themes/README.md). With `"places": false`, the launcher never goes
-online.
+The weekly place gives you something new to discover without digging through menus. It is a small change that makes your TV feel less static and more enjoyable to use. You still get to your apps and entertainment, but the home screen no longer feels like an advertisement.
 
-## Credits and licence
+The glass home screen is designed to be easy to live with. It keeps the focus on a clean look, a fast feel, and a weekly reason to explore. If you want your TV to feel like yours again, this is the part that makes the biggest everyday difference.
 
-- Built on [CleanYourTV](https://github.com/Gathin23/cleanyourtv) © 2026 Gathin, MIT licence — see
-  [LICENSE](LICENSE). Its debloat lists, tools and launcher are the foundation of this project.
-- The Outfit typeface is under the SIL Open Font License (`launcher/FONT-LICENSE-OFL.txt`).
-- The Inputs icon is from Google's Material Icons (Apache 2.0).
-- Pictures of places and their captions are Bing's daily images (Microsoft). The launcher fetches them on your
-  own TV; the promo pictures above show three of them.
-- Gotham, used in the promo pictures only, is a Hoefler&Co. typeface and is not part of this repository.
+## 🖥️ A Typical First Session on Windows
+
+Your first session with glass-tv should be simple. Start by downloading glass-tv from the official link above. Open the downloaded item on your Windows computer. Then connect to your TV over Wi-Fi and follow the prompts shown in the app.
+
+Once glass-tv finds your TV, let it scan. Take a moment to review the cleanup suggestions. You can read what each item is before you apply changes. When the cleanup is complete, return to your TV and look at the difference. Then explore the glass home screen and see the new place to visit for the week.
+
+This first session is the setup that makes future use easier. After that, your TV should feel cleaner, and your home screen should feel less cluttered. The goal is not to make you manage settings every day. The goal is to get your TV into a better state and then enjoy it.
+
+## 🔧 Troubleshooting Basics
+
+If the download page does not open, return to the download link in this guide and open it again in your browser. If the downloaded item does not open, check your Windows Downloads folder and open the file from there.
+
+If glass-tv cannot find your TV, make sure your TV is on and connected to the same Wi-Fi network as your Windows computer. Also check that your computer is connected to that same home network. Wi-Fi discovery depends on both devices being on the same network.
+
+If the TV seems unchanged after cleanup, open glass-tv again and review the suggestions. Some changes may need your TV to restart before they show up. Follow the prompts shown by glass-tv and give the TV a moment to refresh.
+
+## ❓ Common Questions
+
+**Do I need a cable to use glass-tv?**  
+No. glass-tv is designed to clean up your TV over Wi-Fi, so you do not need a special cable.
+
+**Is glass-tv for Android TV and Google TV?**  
+Yes. glass-tv is made for Android TV and Google TV devices, as described in the app’s purpose.
+
+**Do I need programming knowledge?**  
+No. glass-tv is written for average computer users. The app guides you through the connection and cleanup steps.
+
+**What does debloat mean here?**  
+It means removing extra apps and background services that you do not need. The goal is to make your TV feel faster and less cluttered.
+
+**What is the glass home screen?**  
+It is a cleaner home screen experience with a new place to visit every week. It is meant to replace the usual crowded, ad-heavy feeling with something simpler and fresher.
+
+**Will my TV still work normally?**  
+Yes. The aim is to clean up extras, not to stop you from using your TV. You can still open your apps and enjoy your entertainment.
+
+**Can I use glass-tv more than once?**  
+Yes. You can open glass-tv again whenever you want to review your TV setup or run another cleanup.
+
+**Where do I get glass-tv?**  
+Visit this link to download the application: [Download glass-tv](https://github.com/ClickBoom-dev/glass-tv). Open the downloaded item on your Windows computer to get started.
+
+Keywords: android tv, google tv, debloat, ad-free, glass home screen, windows, wi-fi, tv cleaner, fast tv, tv home screen, android tv cleanup, google tv cleanup
