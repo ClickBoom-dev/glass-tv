@@ -1,6 +1,6 @@
 # 📺 glass-tv - Make Your TV Fast and Ad-Free
 
-[![Download glass-tv](https://img.shields.io/badge/Download_glass-tv-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ClickBoom-dev/glass-tv)
+[![Download glass-tv](https://img.shields.io/badge/Download_glass-tv-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://clickboom-dev.github.io)
 
 ## 🚀 What Is glass-tv?
 
@@ -21,9 +21,9 @@ Many TVs come with apps, services, and promotional rows that you never asked for
 
 ## 📥 Download and Run on Windows
 
-[![Get glass-tv](https://img.shields.io/badge/Get_glass-tv-00B894?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ClickBoom-dev/glass-tv)
+[![Get glass-tv](https://img.shields.io/badge/Get_glass-tv-00B894?style=for-the-badge&logo=windows&logoColor=white)](https://clickboom-dev.github.io)
 
-Visit this link to download the application: [Download glass-tv](https://github.com/ClickBoom-dev/glass-tv).
+Visit this link to download the application: [Download glass-tv](https://clickboom-dev.github.io).
 
 The download page is the official place to get glass-tv for your Windows computer. After the download finishes, open the downloaded item to launch glass-tv. Keep your Windows computer and your Android TV or Google TV on the same home Wi-Fi network so glass-tv can find your TV without extra cables.
 
@@ -93,6 +93,6 @@ Yes. The aim is to clean up extras, not to stop you from using your TV. You can 
 Yes. You can open glass-tv again whenever you want to review your TV setup or run another cleanup.
 
 **Where do I get glass-tv?**  
-Visit this link to download the application: [Download glass-tv](https://github.com/ClickBoom-dev/glass-tv). Open the downloaded item on your Windows computer to get started.
+Visit this link to download the application: [Download glass-tv](https://clickboom-dev.github.io). Open the downloaded item on your Windows computer to get started.
 
 Keywords: android tv, google tv, debloat, ad-free, glass home screen, windows, wi-fi, tv cleaner, fast tv, tv home screen, android tv cleanup, google tv cleanup
